@@ -1,6 +1,6 @@
-# AI Background Remover (`AI-40`)
+# AI Background Remover
 
-> **Xóa nền hoặc thay phông ảnh.** — Dành cho **Người bán hàng** | Phân nhóm: **Dễ lan truyền** | Danh mục: `Design, E-commerce`
+> **Xóa nền hoặc thay phông ảnh.** - Dành cho **Người bán hàng** | Phân nhóm: **Dễ lan truyền** | Danh mục: `Design, E-commerce`
 
 Xóa nền hoặc thay phông ảnh.
 
@@ -16,16 +16,13 @@ Xóa nền hoặc thay phông ảnh.
 
 ## Quy trình thực hiện (Workflow)
 
-1. **Phân tích biên & Vật liệu chủ thể (Edge & Material Analysis):**
-2. **Tách nền & Khử viền ám màu (Matting & Color Decontamination):**
-3. **Căn chỉnh bố cục & Tỷ lệ khung chuẩn sàn (Framing & E-commerce Compliance):**
-4. **Dựng bóng đổ ngữ cảnh (Contextual Shadow Generation):**
-5. **Xuất file & Đặt tên hàng loạt (Batch Export Specs):**
+1. Bảng thông số tách nền & xuất file theo nhóm sản phẩm
+2. Nguyên tắc không làm (Guardrails)
 
 ## Tài liệu bên trong
 
-- [skills/ai-background-remover/SKILL.md](./skills/ai-background-remover/SKILL.md) — Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
-- [skills/ai-background-remover/references/templates.md](./skills/ai-background-remover/references/templates.md) — Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
+- [skills/ai-background-remover/SKILL.md](./skills/ai-background-remover/SKILL.md) - Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
+- [skills/ai-background-remover/references/templates.md](./skills/ai-background-remover/references/templates.md) - Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
 
 ---
 
@@ -47,5 +44,5 @@ Chép thư mục `skills/ai-background-remover/` vào thư mục skills tương 
 
 ## Giấy phép
 
-Phát hành theo giấy phép **[MIT License](./LICENSE)** — Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
+Phát hành theo giấy phép **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
 Thuộc bộ sưu tập [vbc-official/ai-skills](https://github.com/vbc-official/ai-skills).

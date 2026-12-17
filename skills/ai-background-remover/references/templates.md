@@ -1,4 +1,4 @@
-# Templates & Worked Example — AI Background Remover
+# Templates & Worked Example - AI Background Remover
 
 Tài liệu gồm 2 mẫu chuẩn (copy-ready) cho tách nền/thay phông TMĐT và 1 ví dụ thực tế tiếng Việt dành cho người bán hàng.
 
@@ -50,12 +50,12 @@ floating object, harsh fake drop shadow, distorted product label, altered logo, 
   - Chạy **Color Decontamination** khử ánh nâu/vàng ở viền đáy chai và cân bằng trắng nhẹ để thủy tinh trông trong trẻo hơn.
 
 ### 2. Cấu hình xuất 2 bộ ảnh
-- **Bộ A — Ảnh chính Shopee/TikTok Shop (`1:1`, `2000 × 2000 px`):**
+- **Bộ A - Ảnh chính Shopee/TikTok Shop (`1:1`, `2000 × 2000 px`):**
   - Nền trắng tuyệt đối `#FFFFFF`.
   - Chai serum đặt chính giữa, chiều cao chiếm `80%` khung hình (chừa `10%` trên/dưới để không bị khung Freeship/Voucher của Shopee che mất nắp chai).
   - Thêm **Contact Shadow** mảnh ngay dưới đáy chai (opacity `20%`, blur `6 px`) để chai không bị cảm giác "bay" trên nền trắng.
   - Xuất **JPG (sRGB, 90%)**, đặt tên `serum-01_main.jpg` (`~280 KB`).
-- **Bộ B — Ảnh lifestyle thay phông (dùng cho ảnh thứ 2 trong album):**
+- **Bộ B - Ảnh lifestyle thay phông (dùng cho ảnh thứ 2 trong album):**
   - Giữ nguyên file tách nền `serum-01_cutout.png`, ghép lên bục đá travertine màu kem sáng với ánh nắng nhẹ chiếu từ góc trên bên trái.
   - Tạo bóng đổ dài nhẹ về bên phải (`opacity 15%`), giữ phông nền hơi mờ (`f/4`) để nổi bật chai serum.
 
