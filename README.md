@@ -1,12 +1,13 @@
 # AI Background Remover
 
-> **Xóa nền hoặc thay phông ảnh.** - Dành cho **Người bán hàng** | Phân nhóm: **Dễ lan truyền** | Danh mục: `Design, E-commerce`
+> **EN:** Remove or replace photo backgrounds cleanly | **VI:** Xóa nền hoặc thay phông ảnh
+> **Target Users / Đối tượng:** Sellers / Người bán hàng | **Group:** Dễ lan truyền | **Categories:** `Design, E-commerce`
 
-Xóa nền hoặc thay phông ảnh.
+Remove or replace photo backgrounds cleanly. Xóa nền hoặc thay phông ảnh.
 
 ---
 
-## Khi nào sử dụng (When to Use)
+## When to Use / Khi nào sử dụng
 
 - Cần xóa nền ảnh sản phẩm chụp tại nhà (bàn gỗ, nền gạch, phông lộn xộn) để chuyển sang nền trắng tinh hoặc phông studio.
 - Gặp lỗi tách nền phổ biến: mất sợi tóc tơ, viền xanh/trắng quanh sản phẩm (color fringing), mất độ trong suốt của chai thủy tinh, túi nilon hoặc ren/voan.
@@ -14,35 +15,35 @@ Xóa nền hoặc thay phông ảnh.
 - Muốn thay phông lifestyle (bàn đá marble, bục gỗ, ánh sáng nắng xiên) kèm bóng đổ tiếp xúc (contact shadow) tự nhiên.
 - Cần quy trình xuất file hàng loạt (batch export) đúng định dạng PNG, JPG hoặc WebP tối ưu tốc độ tải trang.
 
-## Quy trình thực hiện (Workflow)
+## Workflow / Quy trình thực hiện
 
 1. Bảng thông số tách nền & xuất file theo nhóm sản phẩm
 2. Nguyên tắc không làm (Guardrails)
 
-## Tài liệu bên trong
+## Inside This Skill / Tài liệu bên trong
 
-- [skills/ai-background-remover/SKILL.md](./skills/ai-background-remover/SKILL.md) - Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
-- [skills/ai-background-remover/references/templates.md](./skills/ai-background-remover/references/templates.md) - Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
+- [skills/ai-background-remover/SKILL.md](./skills/ai-background-remover/SKILL.md) - Operating manual, Smart Defaults, output blueprint, and validation checklist.
+- [skills/ai-background-remover/references/templates.md](./skills/ai-background-remover/references/templates.md) - Copy-ready English & Vietnamese templates and worked examples.
 
 ---
 
-## Cài đặt (Installation)
+## Installation / Cài đặt
 
 ```bash
 git clone https://github.com/vbc-official/ai-background-remover.git
 ```
 
-### Antigravity (dạng Plugin)
-Chép thư mục `ai-background-remover/` vào:
+### Antigravity (Plugin)
+Copy `ai-background-remover/` into your plugins directory / Chép thư mục `ai-background-remover/` vào:
 - **Windows:** `%USERPROFILE%\.gemini\config\plugins\ai-background-remover\`
 - **macOS / Linux:** `~/.gemini/config/plugins/ai-background-remover/`
 
-### Antigravity / Gemini CLI / Claude Code / Codex / Cursor (dạng Skill độc lập)
-Chép thư mục `skills/ai-background-remover/` vào thư mục skills tương ứng (`~/.gemini/config/skills/`, `~/.claude/skills/`, hoặc `.agents/skills/` trong dự án).
+### Antigravity / Gemini CLI / Claude Code / Codex / Cursor (Standalone Skill)
+Copy `skills/ai-background-remover/` into `~/.gemini/config/skills/`, `~/.claude/skills/`, or `.agents/skills/` in your project.
 
 ---
 
-## Giấy phép
+## License / Giấy phép
 
-Phát hành theo giấy phép **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
-Thuộc bộ sưu tập [vbc-official/ai-skills](https://github.com/vbc-official/ai-skills).
+Released under the **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (VBC).
+Part of [vbc-official/ai-skills](https://github.com/vbc-official/ai-skills).

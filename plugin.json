@@ -1,6 +1,6 @@
 {
   "name": "ai-background-remover",
-  "displayName": "AI Background Remover - Xóa nền hoặc thay phông ảnh",
+  "displayName": "AI Background Remover - Remove or replace photo backgrounds cleanly | Xóa nền hoặc thay phông ảnh",
   "version": "1.0.0",
   "author": {
     "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-background-remover",
   "homepage": "https://github.com/vbc-official/ai-background-remover",
-  "description": "Xóa nền hoặc thay phông ảnh. Dành cho Người bán hàng.",
+  "description": "Remove or replace photo backgrounds cleanly. Xóa nền hoặc thay phông ảnh. Target: Sellers / Người bán hàng.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Cần xóa nền ảnh sản phẩm chụp tại nhà (bàn gỗ, nền gạch, phông lộn xộn) để chuyển sang nền trắng tinh hoặc phông studio",

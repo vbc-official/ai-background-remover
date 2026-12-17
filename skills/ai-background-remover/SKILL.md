@@ -13,6 +13,8 @@ metadata:
 
 # AI Background Remover - Tách nền & Thay phông chuẩn TMĐT
 
+> **Language Rule / Quy tắc ngôn ngữ:** Respond in the user's language (English or Vietnamese) or bilingually when requested.
+
 Skill giúp người bán hàng online xử lý nhanh ảnh sản phẩm và ảnh mẫu thời trang: tách nền sạch biên, giữ nguyên chi tiết phức tạp (tóc bay, vải voan, thủy tinh trong suốt), thay phông đạt chuẩn sàn thương mại điện tử và tạo bóng đổ chân thực để sản phẩm không bị "dán ghép" giả tạo.
 
 ## Khi nào kích hoạt (When to Use)
