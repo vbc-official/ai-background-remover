@@ -1,0 +1,18 @@
+{
+  "name": "ai-background-remover",
+  "displayName": "AI Background Remover (AI-40) — Xóa nền hoặc thay phông ảnh",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ai-background-remover",
+  "homepage": "https://github.com/vbc-official/ai-background-remover",
+  "description": "Xóa nền hoặc thay phông ảnh. Dành cho Người bán hàng.",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Cần xóa nền ảnh sản phẩm chụp tại nhà (bàn gỗ, nền gạch, phông lộn xộn) để chuyển sang nền trắng tinh hoặc phông studio",
+    "Gặp lỗi tách nền phổ biến: mất sợi tóc tơ, viền xanh/trắng quanh sản phẩm (color fringing), mất độ trong suốt của chai thủy tinh, túi nilon hoặc ren/voan",
+    "Cần chuẩn hóa ảnh bìa sản phẩm theo quy định của Shopee, Lazada, TikTok Shop hoặc Amazon (nền trắng #FFFFFF, tỷ lệ khung hình, khoảng trắng an toàn)"
+  ]
+}
