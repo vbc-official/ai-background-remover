@@ -1,14 +1,7 @@
 ---
 name: ai-background-remover
-description: "Xóa nền và thay phông ảnh sản phẩm/chân dung cho người bán hàng: tách biên alpha matting mượt (tóc, kính, voan), chuẩn nền trắng sàn TMĐT (Shopee/Lazada/Amazon), tạo bóng đổ tự nhiên và xuất file hàng loạt."
-metadata:
-  code: "AI-40"
-  title: "AI Background Remover"
-  group: "Dễ lan truyền"
-  priority: null
-  target_users: "Người bán hàng"
-  menu_categories: ["Design", "E-commerce"]
-  version: "1.0.0"
+description: >-
+  Use when applying AI Background Remover: Xóa nền và thay phông ảnh sản phẩm/chân dung cho người bán hàng: tách biên alpha matting mượt (tóc, kính, voan), chuẩn nền trắng sàn TMĐT (Shopee/Lazada/Amazon), tạo bóng đổ tự nhiên và xuất file hàng loạt.
 ---
 
 # AI Background Remover - Tách nền & Thay phông chuẩn TMĐT

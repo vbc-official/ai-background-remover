@@ -7,7 +7,7 @@
     "url": "https://github.com/vbc-official"
   },
   "repository": "https://github.com/vbc-official/ai-background-remover",
-  "homepage": "https://github.com/vbc-official/ai-background-remover",
+  "homepage": "https://github.com/vbc-official",
   "description": "Remove or replace photo backgrounds cleanly. Xóa nền hoặc thay phông ảnh. Target: Sellers / Người bán hàng.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
