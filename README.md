@@ -53,6 +53,14 @@ Copy `skills/ai-background-remover/` into `~/.gemini/config/skills/`, `~/.claude
 - *"Gặp lỗi tách nền phổ biến: mất sợi tóc tơ, viền xanh/trắng quanh sản phẩm (color fringing), mất độ trong suốt của chai thủy tinh, túi nilon hoặc ren/voan"*
 - *"Cần chuẩn hóa ảnh bìa sản phẩm theo quy định của Shopee, Lazada, TikTok Shop hoặc Amazon (nền trắng #FFFFFF, tỷ lệ khung hình, khoảng trắng an toàn)"*
 
+## English Overview & Agent Prompts
+
+- **Summary:** Remove or replace photo backgrounds cleanly
+- **Target Audience:** Sellers
+- **Operating Manual:** See [skills/ai-background-remover/SKILL.md](./skills/ai-background-remover/SKILL.md) for full English/Vietnamese instructions, smart defaults, and validation checklists.
+- **Sample English Prompts:**
+- *"Use ai-background-remover to remove or replace photo backgrounds cleanly."*
+
 ---
 
 ## License / Giấy phép

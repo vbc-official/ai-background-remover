@@ -1,7 +1,7 @@
 ---
 name: ai-background-remover
 description: >-
-  Use when applying AI Background Remover: Xóa nền và thay phông ảnh sản phẩm/chân dung cho người bán hàng: tách biên alpha matting mượt (tóc, kính, voan), chuẩn nền trắng sàn TMĐT (Shopee/Lazada/Amazon), tạo bóng đổ tự nhiên và xuất file hàng loạt.
+  Use when you need to remove or replace photo backgrounds cleanly | Kích hoạt khi cần xóa nền hoặc thay phông ảnh.
 ---
 
 # AI Background Remover - Tách nền & Thay phông chuẩn TMĐT
